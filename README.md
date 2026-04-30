@@ -46,6 +46,3 @@ Feature names are sanitized automatically: lowercased, non-alphanumeric characte
 
 **Requirements:** `git`, bash. VS Code opening uses `code -n` with a macOS fallback to `open -a "Visual Studio Code"`.
 
-## Contributing
-
-All scripts use `set -euo pipefail`. Run `shellcheck` on any changed scripts before committing.
